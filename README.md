@@ -39,9 +39,6 @@
 
 ---
 
-
----
-
 ## 🎯 Current Goals
 
 - 📚 Strengthen my DSA fundamentals.
