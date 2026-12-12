@@ -70,6 +70,8 @@
 
 </div>
 
+---
+
 # 🏎️
 
 A mini racing game built with HTML, CSS and JavaScript!
