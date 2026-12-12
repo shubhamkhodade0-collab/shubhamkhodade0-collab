@@ -69,3 +69,16 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=shubhamkhodade0-collab&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
+
+# 🏎️
+
+A mini racing game built with HTML, CSS and JavaScript!
+
+🎮 **[PLAY NEON RACER HERE](https://dodgecar.netlify.app/)**
+
+Dodge traffic, collect coins, and beat your high score!
+
+### Controls
+- ⬅️ Left Arrow / A — Move left
+- ➡️ Right Arrow / D — Move right
+- 📱 Mobile — Swipe left or right
